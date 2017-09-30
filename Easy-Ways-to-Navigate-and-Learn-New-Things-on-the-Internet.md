@@ -27,7 +27,7 @@ To pay for your course, you may need to open up an online financial account to e
 There are amazing “how to” sites with punchy articles and videos that can teach you anything you want to learn. Fabhow is one of those sites. Fabhow features a pool of regularly updated articles on how to do anything you can imagine.
  
 ## Watch videos
-Youtube does a great job in gathering tutorial videos. Some videos teach how to cook, sing, ride a bike, plant a garden and lots of many others. All you do is go to youtube and search for the kind of video you want to watch. If you are the practical type of learner, then start from youtube.
+[Youtube](https://www.Youtube.com) does a great job in gathering tutorial videos. Some videos teach how to cook, sing, ride a bike, plant a garden and lots of many others. All you do is go to youtube and search for the kind of video you want to watch. If you are the practical type of learner, then start from youtube.
 
 ## Ask Questions
 There are soo many passionate yet knowledgeable people on the web ready to help. They are spread across personal blogs, social media pages and other corners of the internet. Quora is one of the best question answer sites. What happens is that you sign up an account with them and then you get access to ask a question. Several other members are experts in different fields, and they will respond with an answer. Quora is great because it filters the responses and rates them accordingly so that you get to read the most knowledgeable answer at the top and then the other answers follow at the bottom.
