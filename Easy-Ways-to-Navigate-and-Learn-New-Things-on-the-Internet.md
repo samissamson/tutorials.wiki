@@ -1,4 +1,4 @@
-Filled with more than 4 billion web pages, the internet is soo resourceful. But if you don’t know how to go about the web, you will spend several hours wondering around your device’s screen and won’t grasp a thing.
+Filled with more than 4 billion web pages, the internet is so resourceful. But if you don’t know how to go about the web, you will spend several hours wondering around your device’s screen and won’t grasp a thing.
 
 The internet can teach you things that you will never learn in school. Things like how to nurse a baby, how to make money online, how to fix a broken pipe, and millions of other things.
 
