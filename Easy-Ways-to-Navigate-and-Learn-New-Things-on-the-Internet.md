@@ -24,7 +24,7 @@ Learning institutes have taken a turn to create online studies, but that’s not
 To pay for your course, you may need to open up an online financial account to enable you to make money transfers for your payments. The most common form of payment used online is online transfer sites such as PayPal. But make sure you protect your online financial accounts just like you do your bank account at your local bank.
 
 ## Visit “how to do” sites
-There are amazing “how to” sites with punchy articles and videos that can teach you anything you want to learn. Fabhow is one of those sites. Fabhow features a pool of regularly updated articles on how to do anything you can imagine.
+There are amazing “how to” sites with punchy articles and videos that can teach you anything you want to learn. [Fabhow](https://www.fabhow.com) is one of those sites. Fabhow features a pool of regularly updated articles on how to do anything you can imagine.
  
 ## Watch videos
 [Youtube](https://www.Youtube.com) does a great job in gathering tutorial videos. Some videos teach how to cook, sing, ride a bike, plant a garden and lots of many others. All you do is go to youtube and search for the kind of video you want to watch. If you are the practical type of learner, then start from youtube.
